@@ -6,7 +6,7 @@
 
 Each page is rendered with headless Chromium using the site's print stylesheet, so a PDF looks like the
 printed page. Links to other pages are rewritten to the public site, because a PDF cannot follow a
-relative link. Output: site/pdf/<guide>.pdf and site/sarangs-data-engineering-handbook.pdf.
+relative link. Output: site/pdf/<guide>.pdf and site/hichams-data-engineering-handbook.pdf.
 Exits with code 1 if any page fails to render.
 """
 from __future__ import annotations
@@ -24,7 +24,7 @@ from playwright.sync_api import sync_playwright
 from pypdf import PdfReader, PdfWriter
 
 ROOT = Path(__file__).resolve().parent.parent
-COMBINED = "sarangs-data-engineering-handbook.pdf"
+COMBINED = "hichams-data-engineering-handbook.pdf"
 
 
 def load_config() -> dict:
@@ -78,7 +78,7 @@ def main() -> int:
     threading.Thread(target=server.serve_forever, daemon=True).start()
     origin = f"http://127.0.0.1:{server.server_address[1]}/"
     footer = ('<div style="font-size:8px;width:100%;padding:0 12mm;display:flex;justify-content:space-between;color:#666">'
-              '<span>Sarang\'s Data Engineering Handbook</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>')
+              '<span>Hicham\'s Data Engineering Handbook</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>')
 
     failures, built = [], []
     with sync_playwright() as p:
@@ -112,7 +112,7 @@ def main() -> int:
             if parent is None:
                 parent = outline_sections[section] = writer.add_outline_item(section, start)
             writer.add_outline_item(title, start, parent=parent)
-        writer.add_metadata({"/Title": "Sarang's Data Engineering Handbook", "/Author": "Sarang Ambekar"})
+        writer.add_metadata({"/Title": "Hicham's Data Engineering Handbook", "/Author": "Hicham Errihani"})
         with open(site / COMBINED, "wb") as f:
             writer.write(f)
         print(f"{COMBINED}: {len(writer.pages)} pages, {(site / COMBINED).stat().st_size / 1e6:.1f} MB")

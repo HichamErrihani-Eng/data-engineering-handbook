@@ -9,7 +9,7 @@ lab_source: labs/10-cdc-debezium/docker-compose.yml
 
 **Prerequisites:** [DE Concepts](../00-foundations/de-concepts.md) · [Python for DE](../00-foundations/python-reference.md) · [SQL](../00-foundations/sql-reference.md)
 
-**Related:** [Lab 10](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/10-cdc-debezium) · [Kafka](../04-streaming/kafka-reference.md) · [Cloud Storage](../01-storage/cloud-storage.md) · [Data Quality](../05-quality-governance/data-quality.md) · [Airflow](../03-orchestration/airflow-reference.md) · [NoSQL and Operational Stores](../01-storage/nosql-operational-stores.md) · [Streaming SQL](../04-streaming/streaming-sql.md) · [Glossary](../99-reference/glossary.md)
+**Related:** [Lab 10](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/10-cdc-debezium) · [Kafka](../04-streaming/kafka-reference.md) · [Cloud Storage](../01-storage/cloud-storage.md) · [Data Quality](../05-quality-governance/data-quality.md) · [Airflow](../03-orchestration/airflow-reference.md) · [NoSQL and Operational Stores](../01-storage/nosql-operational-stores.md) · [Streaming SQL](../04-streaming/streaming-sql.md) · [Glossary](../99-reference/glossary.md)
 
 ---
 

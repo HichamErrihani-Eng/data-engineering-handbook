@@ -1,6 +1,6 @@
 # Governance
 
-How decisions are made in Sarang's Data Engineering Handbook, who can do what, and how someone becomes a reviewer or maintainer. It is short on purpose. The project is small, and this page should change as it grows.
+How decisions are made in Hicham's Data Engineering Handbook, who can do what, and how someone becomes a reviewer or maintainer. It is short on purpose. The project is small, and this page should change as it grows.
 
 ## Roles
 
@@ -9,19 +9,19 @@ How decisions are made in Sarang's Data Engineering Handbook, who can do what, a
 | **Contributor** | Opens issues and pull requests, reviews others' changes, answers questions | Nothing to do. Anyone can contribute, and the [contribution guide](CONTRIBUTING.md) starts with tasks that take 30 to 60 minutes |
 | **Reviewer** | Is listed in [`.github/CODEOWNERS`](.github/CODEOWNERS) for an area (for example streaming, AI, or the labs), is asked to review pull requests that touch it, and can approve them | Have several substantive pull requests or reviews merged in that area, follow the conventions, and ask in an issue or be invited by a maintainer |
 | **Maintainer** | Merges pull requests, publishes releases, triages issues, runs the [monthly routine](docs/maintenance.md#monthly-routine), and can change repository settings | Be a reviewer for at least three months with reliable, kind reviews, and be invited by the existing maintainers |
-| **Owner** | Has administrator access to the repository, its Pages site and its secrets | The founder, currently [@sarangambekar1997](https://github.com/sarangambekar1997) |
+| **Owner** | Has administrator access to the repository, its Pages site and its secrets | The founder, currently [@HichamErrihani-Eng](https://github.com/HichamErrihani-Eng) |
 
 ## Current maintainers
 
 | Name | Role | Areas |
 |------|------|-------|
-| [@sarangambekar1997](https://github.com/sarangambekar1997) | Owner and maintainer | Everything |
+| [@HichamErrihani-Eng](https://github.com/HichamErrihani-Eng) | Owner and maintainer | Everything |
 
-**Reviewers wanted** for any topic area, and especially for the labs (which need someone who can run Docker) and for the AI guides, whose tools change fastest. Comment on a [help wanted](https://github.com/sarangambekar1997/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22help+wanted%22) issue, or open an issue titled *Reviewer request* saying which area you know.
+**Reviewers wanted** for any topic area, and especially for the labs (which need someone who can run Docker) and for the AI guides, whose tools change fastest. Comment on a [help wanted](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22help+wanted%22) issue, or open an issue titled *Reviewer request* saying which area you know.
 
 ## How decisions are made
 
-- **Most changes need no discussion.** A pull request that fixes an error, or follows an accepted [topic request](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=topic-request.yml), is merged when CI passes and a reviewer approves it.
+- **Most changes need no discussion.** A pull request that fixes an error, or follows an accepted [topic request](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=topic-request.yml), is merged when CI passes and a reviewer approves it.
 - **Larger changes are discussed first**, in an issue: a new guide or lab, a change to the template or conventions, a new tool in the build. The [roadmap](docs/roadmap.md) records the outcome.
 - **Disagreements** are settled by the maintainers, aiming for agreement. If they cannot agree, the owner decides and writes down the reason in the issue.
 - **This page changes by pull request**, like everything else.

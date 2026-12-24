@@ -75,7 +75,7 @@ The handbook now meets the bar this changelog set for 1.0: coverage rounds A-C a
 
 ### Changed
 
-- Renamed the project to "Sarang's Data Engineering Handbook" (#7).
+- Renamed the project to "Hicham's Data Engineering Handbook" (#7).
 - Refreshed AI model IDs and links, and standardized the Common Pitfalls sections (#6).
 
 ### Fixed
@@ -96,9 +96,9 @@ The handbook now meets the bar this changelog set for 1.0: coverage rounds A-C a
 - The MkDocs Material site with a strict build in CI and deployment to GitHub Pages (#3).
 - Eight more guides, for 38 in total: ingestion and CDC, system design, BigQuery, Redshift, DuckDB and Polars, Flink, governance and cost optimization (#4).
 
-[Unreleased]: https://github.com/sarangambekar1997/data-engineering-handbook/compare/v0.5.0...HEAD
-[0.5.0]: https://github.com/sarangambekar1997/data-engineering-handbook/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/sarangambekar1997/data-engineering-handbook/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/sarangambekar1997/data-engineering-handbook/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/sarangambekar1997/data-engineering-handbook/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/sarangambekar1997/data-engineering-handbook/releases/tag/v0.1.0
+[Unreleased]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/HichamErrihani-Eng/data-engineering-handbook/releases/tag/v0.1.0

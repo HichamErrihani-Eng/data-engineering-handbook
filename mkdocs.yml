@@ -1,10 +1,10 @@
-site_name: "Sarang's Data Engineering Handbook"
+site_name: "Hicham's Data Engineering Handbook"
 site_description: A connected reference for data engineering — foundations, storage, processing, orchestration, streaming, quality, infrastructure, and AI.
-site_url: https://sarangambekar1997.github.io/data-engineering-handbook/
-repo_url: https://github.com/sarangambekar1997/data-engineering-handbook
+site_url: https://HichamErrihani-Eng.github.io/data-engineering-handbook/
+repo_url: https://github.com/HichamErrihani-Eng/data-engineering-handbook
 repo_name: data-engineering-handbook
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; 2026 Sarang Ambekar · MIT License
+copyright: Copyright &copy; 2026 Hicham Errihani · MIT License
 
 docs_dir: docs
 exclude_docs: |
@@ -83,8 +83,8 @@ extra:
   pdf_downloads: true
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/sarangambekar1997
-      name: Sarang Ambekar on GitHub
+      link: https://github.com/HichamErrihani-Eng
+      name: Hicham Errihani on GitHub
 
 markdown_extensions:
   - abbr

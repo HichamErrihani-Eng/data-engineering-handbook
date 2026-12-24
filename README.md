@@ -1,17 +1,17 @@
-# Sarang's Data Engineering Handbook
+# Hicham's Data Engineering Handbook
 
 All of my data engineering knowledge in one place: concepts, tools, and production patterns,
 from first query to production pipelines, plus the AI/LLM engineering that now sits alongside them.
 
 Every guide goes **Basic → Intermediate → Advanced** with working code examples.
 
-**→ Read it as a website: [sarangambekar1997.github.io/data-engineering-handbook](https://sarangambekar1997.github.io/data-engineering-handbook/)** — searchable, with navigation and dark mode
+**→ Read it as a website: [HichamErrihani-Eng.github.io/data-engineering-handbook](https://HichamErrihani-Eng.github.io/data-engineering-handbook/)** — searchable, with navigation and dark mode
 
 **→ Or start here on GitHub: [Full index & learning paths](docs/README.md)**
 
-**→ Offline: [download the whole handbook as a PDF](https://sarangambekar1997.github.io/data-engineering-handbook/sarangs-data-engineering-handbook.pdf)** (about 24 MB, with bookmarks)
+**→ Offline: [download the whole handbook as a PDF](https://HichamErrihani-Eng.github.io/data-engineering-handbook/hichams-data-engineering-handbook.pdf)** (about 24 MB, with bookmarks)
 
-**→ Run the labs without local setup:** [open in a GitHub Codespace](https://codespaces.new/sarangambekar1997/data-engineering-handbook) (Python, Java and Docker included)
+**→ Run the labs without local setup:** [open in a GitHub Codespace](https://codespaces.new/HichamErrihani-Eng/data-engineering-handbook) (Python, Java and Docker included)
 
 ---
 
@@ -97,16 +97,16 @@ Pull requests that touch `docs/` are built in strict mode by CI and every code b
 
 ## Community
 
-Corrections, new topics and reviews are welcome, and there are small [good first issues](https://github.com/sarangambekar1997/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22) for a first contribution.
+Corrections, new topics and reviews are welcome, and there are small [good first issues](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22) for a first contribution.
 
 - [Contributing](CONTRIBUTING.md): the first-contribution path and the writing rules
 - [Roadmap](docs/roadmap.md): what is planned and where help is wanted
 - [How it is maintained](docs/maintenance.md): what the review dates mean
-- [Discussions](https://github.com/sarangambekar1997/data-engineering-handbook/discussions): questions and ideas
+- [Discussions](https://github.com/HichamErrihani-Eng/data-engineering-handbook/discussions): questions and ideas
 - [Changelog](CHANGELOG.md): what changed in each release
 
 To cite the handbook, use the **Cite this repository** button on GitHub, which reads [`CITATION.cff`](CITATION.cff).
 
 ## License
 
-[MIT](LICENSE) © Sarang Ambekar
+[MIT](LICENSE) © Hicham Errihani

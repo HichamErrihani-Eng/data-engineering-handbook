@@ -106,6 +106,6 @@ A pull request that changes `verified:` should say in its description what was c
 
 ## Reporting a problem
 
-- Open a [correction issue](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=correction.yml) with the guide, the section and a link to the vendor documentation that shows the correct behaviour.
-- To propose a topic, use the [topic request](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=topic-request.yml) template.
-- See [Contributing](https://github.com/sarangambekar1997/data-engineering-handbook/blob/main/CONTRIBUTING.md) for how to submit a change.
+- Open a [correction issue](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=correction.yml) with the guide, the section and a link to the vendor documentation that shows the correct behaviour.
+- To propose a topic, use the [topic request](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=topic-request.yml) template.
+- See [Contributing](https://github.com/HichamErrihani-Eng/data-engineering-handbook/blob/main/CONTRIBUTING.md) for how to submit a change.

@@ -11,7 +11,7 @@ lab_source: labs/08-data-quality/requirements.txt
 
 **Related:** [dbt](../02-processing/dbt-reference.md) · [Airflow](../03-orchestration/airflow-reference.md) · [Evals](../07-ai/eval-and-evals.md) · [Data Governance & Lineage](governance-lineage.md) · [Testing and CI/CD](../06-infrastructure/testing-cicd.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 01 — SQL Analytics](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/01-sql-analytics) · [Lab 02 — dbt Transformations](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/02-dbt-transformations) · [Lab 05 — Airflow Orchestration](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/05-airflow-orchestration)
+**Practice:** [Lab 01 — SQL Analytics](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/01-sql-analytics) · [Lab 02 — dbt Transformations](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/02-dbt-transformations) · [Lab 05 — Airflow Orchestration](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/05-airflow-orchestration)
 
 ---
 
@@ -454,7 +454,7 @@ blocking = [r for r in result.results
 print("success:", result.success, "| blocking:", len(blocking), "| failed:", sum(not r.success for r in result.results))
 ```
 
-`result.success` is `False` as soon as *any* expectation fails, including a warning. A gate that should block only on critical failures therefore reads the severity of each result itself, as `blocking` does above, instead of checking `result.success`. [Lab 08](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/08-data-quality) builds this gate and shows it stopping bad, stale and schema-changed data.
+`result.success` is `False` as soon as *any* expectation fails, including a warning. A gate that should block only on critical failures therefore reads the severity of each result itself, as `blocking` does above, instead of checking `result.success`. [Lab 08](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/08-data-quality) builds this gate and shows it stopping bad, stale and schema-changed data.
 
 ---
 

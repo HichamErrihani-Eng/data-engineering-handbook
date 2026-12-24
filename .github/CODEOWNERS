@@ -3,7 +3,7 @@
 # To add an area reviewer, list their handle after the path they know best; the
 # last matching pattern wins, so keep the default first. For example:
 #
-#   /docs/04-streaming/      @sarangambekar1997 @<streaming-reviewer>
-#   /labs/                   @sarangambekar1997 @<labs-reviewer>
+#   /docs/04-streaming/      @HichamErrihani-Eng @<streaming-reviewer>
+#   /labs/                   @HichamErrihani-Eng @<labs-reviewer>
 
-*                            @sarangambekar1997
+*                            @HichamErrihani-Eng

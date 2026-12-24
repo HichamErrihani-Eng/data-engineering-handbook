@@ -9,7 +9,7 @@ Most useful contributions are small, and you do not need to install anything for
 | Task | Effort | How |
 |------|--------|-----|
 | Fix a typo, wrong command or dead link | 5 minutes | Click the pencil icon (**Edit this page**) on any page of the site. GitHub forks the repo and opens the pull request for you. |
-| Review a guide against the vendor documentation | 30-60 minutes | Take a guide from the [good first issue](https://github.com/sarangambekar1997/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22) list, run its commands, correct what changed, update `verified:` and remove `review_status: baseline`. See [Reviewing a guide](docs/maintenance.md#reviewing-a-guide). |
+| Review a guide against the vendor documentation | 30-60 minutes | Take a guide from the [good first issue](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22) list, run its commands, correct what changed, update `verified:` and remove `review_status: baseline`. See [Reviewing a guide](docs/maintenance.md#reviewing-a-guide). |
 | Add an interview question or a glossary term | 15-30 minutes | Follow the format of the existing entries in the guide or in the [glossary](docs/99-reference/glossary.md). |
 | Write a new guide or lab | Several hours | Pick an item marked *help wanted* on the [roadmap](docs/roadmap.md), and comment on its issue first so the work is not duplicated. |
 
@@ -21,7 +21,7 @@ The steps are the same for all of them:
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/sarangambekar1997/data-engineering-handbook/issues) with the guide name, the section, and what is wrong. A link to the vendor documentation that shows the correct behaviour helps a lot.
+Open an [issue](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues) with the guide name, the section, and what is wrong. A link to the vendor documentation that shows the correct behaviour helps a lot.
 
 ## Changing a guide
 
@@ -58,7 +58,7 @@ Each lab runs on a laptop and has a `README.md`, exercises and solutions. See [`
 
 ## Recognition
 
-Contributors are listed on the repository's [contributors page](https://github.com/sarangambekar1997/data-engineering-handbook/graphs/contributors), and each entry in the [changelog](CHANGELOG.md) credits the GitHub handle of the person whose change it records. A contributor who reviews or maintains an area over time can be added to [`.github/CODEOWNERS`](.github/CODEOWNERS) for it.
+Contributors are listed on the repository's [contributors page](https://github.com/HichamErrihani-Eng/data-engineering-handbook/graphs/contributors), and each entry in the [changelog](CHANGELOG.md) credits the GitHub handle of the person whose change it records. A contributor who reviews or maintains an area over time can be added to [`.github/CODEOWNERS`](.github/CODEOWNERS) for it.
 
 ## License
 

@@ -11,7 +11,7 @@ lab_source: labs/03-spark-lakehouse/requirements.txt
 
 **Related:** [Databricks](databricks-reference.md) · [Apache Iceberg](../01-storage/apache-iceberg.md) · [Kafka](../04-streaming/kafka-reference.md) · [DuckDB & Polars](duckdb-polars.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 03 — Spark Lakehouse](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/03-spark-lakehouse)
+**Practice:** [Lab 03 — Spark Lakehouse](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/03-spark-lakehouse)
 
 ---
 
