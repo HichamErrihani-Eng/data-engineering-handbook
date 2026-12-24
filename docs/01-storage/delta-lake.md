@@ -11,7 +11,7 @@ lab_source: labs/03-spark-lakehouse/requirements.txt
 
 **Related:** [Apache Iceberg](apache-iceberg.md) · [Apache Hudi](apache-hudi.md) · [Databricks](../02-processing/databricks-reference.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 03 — Spark Lakehouse](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/03-spark-lakehouse)
+**Practice:** [Lab 03 — Spark Lakehouse](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/03-spark-lakehouse)
 
 ---
 

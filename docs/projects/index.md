@@ -1,17 +1,17 @@
 # Capstone Projects
 > Two end-to-end projects that put the guides together: a data pipeline from raw files to a dashboard, and a RAG system over the handbook itself.
 
-**Related:** [Labs](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs) · [System Design Case Studies](../09-interviews/system-design-case-studies.md) · [Glossary](../99-reference/glossary.md)
+**Related:** [Labs](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs) · [System Design Case Studies](../09-interviews/system-design-case-studies.md) · [Glossary](../99-reference/glossary.md)
 
 ---
 
 ## Why capstones
 
-The [labs](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs) each teach one tool. Real work connects them: data has to be ingested, cleaned, checked, modelled, published and monitored, and each step must survive reruns and bad input. These two projects are small enough to finish in an evening and complete enough to show how the pieces fit, and both run on a laptop with no cloud account. Both are tested in CI.
+The [labs](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs) each teach one tool. Real work connects them: data has to be ingested, cleaned, checked, modelled, published and monitored, and each step must survive reruns and bad input. These two projects are small enough to finish in an evening and complete enough to show how the pieces fit, and both run on a laptop with no cloud account. Both are tested in CI.
 
 ## Project 1: An end-to-end analytics pipeline
 
-**[Capstone 06: Dagster pipeline](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce)** (90–120 minutes)
+**[Capstone 06: Dagster pipeline](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce)** (90–120 minutes)
 
 ```mermaid
 flowchart LR
@@ -32,7 +32,7 @@ You run a pipeline of Dagster assets on DuckDB: raw, staging and marts layers, f
 
 ## Project 2: RAG over the handbook, with evals
 
-**[Capstone 07: Docs RAG](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/07-docs-rag)** (60–90 minutes)
+**[Capstone 07: Docs RAG](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/07-docs-rag)** (60–90 minutes)
 
 ```mermaid
 flowchart LR

@@ -1,9 +1,9 @@
-# Sarang's Data Engineering Handbook
+# Hicham's Data Engineering Handbook
 
 A comprehensive reference for data engineers — from first query to production pipelines.
 Each guide follows a **Basic → Intermediate → Advanced** progression with real, working code examples.
 
-**Offline?** [Download the whole handbook as a PDF](https://sarangambekar1997.github.io/data-engineering-handbook/sarangs-data-engineering-handbook.pdf) (about 24 MB, bookmarked), or the PDF of any single guide from its page.
+**Offline?** [Download the whole handbook as a PDF](https://HichamErrihani-Eng.github.io/data-engineering-handbook/hichams-data-engineering-handbook.pdf) (about 24 MB, bookmarked), or the PDF of any single guide from its page.
 
 ---
 
@@ -231,20 +231,20 @@ Each guide follows a **Basic → Intermediate → Advanced** progression with re
 
 ## Hands-on Labs
 
-Practise with [eight labs and two capstone projects](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs) that run locally. The labs and the first capstone use one realistic e-commerce dataset:
+Practise with [eight labs and two capstone projects](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs) that run locally. The labs and the first capstone use one realistic e-commerce dataset:
 
 | Lab | Practise |
 |-----|----------|
-| [01 — SQL Analytics](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/01-sql-analytics) | Deduplication, window functions, funnels, sessionization (DuckDB) |
-| [02 — dbt Transformations](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/02-dbt-transformations) | Layered models, data and unit tests, incremental models, snapshots |
-| [03 — Spark Lakehouse](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/03-spark-lakehouse) | Medallion pipeline on Delta Lake: `MERGE`, time travel, schema evolution |
-| [04 — Kafka Streaming](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/04-kafka-streaming) | Consumer groups, dead-letter topics, event-time windows, watermarks |
-| [05 — Airflow Orchestration](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/05-airflow-orchestration) | Backfills, idempotent loads, quality gates, pools, asset scheduling |
-| [06 — Capstone: Dagster pipeline](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce) | An end-to-end pipeline with quality gates, quarantine tables and a dashboard (see [Projects](projects/index.md)) |
-| [07 — Capstone: Docs RAG](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/07-docs-rag) | Chunking, BM25 retrieval and a retrieval eval over these guides |
-| [08 — Data Quality Gates](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/08-data-quality) | Great Expectations suites, thresholds and severity, and a gate that blocks bad, stale and schema-changed data |
-| [09 — Iceberg Lakehouse](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse) | The Lab 03 pipeline on Apache Iceberg: snapshots, `MERGE`, schema and partition evolution, maintenance, branches |
-| [10 — CDC with Debezium](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/10-cdc-debezium) | Postgres to Kafka with Debezium, applying changes idempotently, deletes, connector restarts, schema changes |
+| [01 — SQL Analytics](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/01-sql-analytics) | Deduplication, window functions, funnels, sessionization (DuckDB) |
+| [02 — dbt Transformations](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/02-dbt-transformations) | Layered models, data and unit tests, incremental models, snapshots |
+| [03 — Spark Lakehouse](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/03-spark-lakehouse) | Medallion pipeline on Delta Lake: `MERGE`, time travel, schema evolution |
+| [04 — Kafka Streaming](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/04-kafka-streaming) | Consumer groups, dead-letter topics, event-time windows, watermarks |
+| [05 — Airflow Orchestration](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/05-airflow-orchestration) | Backfills, idempotent loads, quality gates, pools, asset scheduling |
+| [06 — Capstone: Dagster pipeline](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce) | An end-to-end pipeline with quality gates, quarantine tables and a dashboard (see [Projects](projects/index.md)) |
+| [07 — Capstone: Docs RAG](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/07-docs-rag) | Chunking, BM25 retrieval and a retrieval eval over these guides |
+| [08 — Data Quality Gates](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/08-data-quality) | Great Expectations suites, thresholds and severity, and a gate that blocks bad, stale and schema-changed data |
+| [09 — Iceberg Lakehouse](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse) | The Lab 03 pipeline on Apache Iceberg: snapshots, `MERGE`, schema and partition evolution, maintenance, branches |
+| [10 — CDC with Debezium](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/10-cdc-debezium) | Postgres to Kafka with Debezium, applying changes idempotently, deletes, connector restarts, schema changes |
 
 ---
 

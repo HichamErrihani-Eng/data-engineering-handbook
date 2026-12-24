@@ -9,7 +9,7 @@ verified: 2026-09-29
 
 **Related:** [PySpark](../02-processing/pyspark-reference.md) · [Data Ingestion & CDC](../02-processing/ingestion-cdc.md) · [Apache Iceberg](../01-storage/apache-iceberg.md) · [Beam and Dataflow](beam-dataflow.md) · [Streaming SQL](streaming-sql.md) · [System Design](../08-architecture/system-design.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 04 — Kafka Streaming](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/04-kafka-streaming)
+**Practice:** [Lab 04 — Kafka Streaming](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/04-kafka-streaming)
 
 ---
 

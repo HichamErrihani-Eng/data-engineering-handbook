@@ -9,7 +9,7 @@ verified: 2026-09-28
 
 **Related:** [Data Quality](../05-quality-governance/data-quality.md) · [dbt](../02-processing/dbt-reference.md) · [Airflow](../03-orchestration/airflow-reference.md) · [Docker](docker-reference.md) · [Terraform](terraform-for-de.md) · [Pipeline Observability](../05-quality-governance/pipeline-observability.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 02 — dbt Transformations](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/02-dbt-transformations) (data tests and unit tests) · [Capstone 06](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce) (blocking quality checks)
+**Practice:** [Lab 02 — dbt Transformations](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/02-dbt-transformations) (data tests and unit tests) · [Capstone 06](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/06-capstone-ecommerce) (blocking quality checks)
 
 ---
 
@@ -188,7 +188,7 @@ Tests are only as good as their inputs. Three sources cover most needs.
 | Source | Use for | Notes |
 |--------|---------|-------|
 | **Hand-written rows** | Unit tests | Small, readable, one behaviour each |
-| **Deterministic synthetic data** | Integration tests, performance checks | A generator with a fixed seed gives the same data every run, so results can be compared. The handbook's [labs](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs) use one, with duplicates, missing keys and late events built in |
+| **Deterministic synthetic data** | Integration tests, performance checks | A generator with a fixed seed gives the same data every run, so results can be compared. The handbook's [labs](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs) use one, with duplicates, missing keys and late events built in |
 | **A sample of production data** | Realistic edge cases | Mask or remove personal data first. Some warehouses can clone production cheaply; otherwise take a bounded sample |
 
 Include the ugly cases on purpose: duplicates, nulls in key columns, out-of-order events, empty batches, the first and last day of a partition, and values at the edge of their type. Bugs cluster there.

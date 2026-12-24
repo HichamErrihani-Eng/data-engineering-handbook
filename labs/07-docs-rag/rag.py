@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 DOCS_DIR = Path(__file__).resolve().parent.parent.parent / "docs"
-SITE_URL = "https://sarangambekar1997.github.io/data-engineering-handbook"
+SITE_URL = "https://HichamErrihani-Eng.github.io/data-engineering-handbook"
 
 STOPWORDS = frozenset(
     "a an and are as at be but by can do does for from has have how i if in into is it its of on or "

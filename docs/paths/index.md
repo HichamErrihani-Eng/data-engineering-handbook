@@ -21,4 +21,4 @@ The guides are organised by topic. These paths reorder them by what a role does 
 
 If none of these fits, the [topic-based paths on the home page](../README.md#learning-paths) cover beginners, warehouses, Spark, streaming and AI engineering. The [interview roadmap](../09-interviews/interview-roadmap.md) maps every topic to the guides that cover it.
 
-Missing a role? Open a [topic request](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=topic-request.yml).
+Missing a role? Open a [topic request](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=topic-request.yml).

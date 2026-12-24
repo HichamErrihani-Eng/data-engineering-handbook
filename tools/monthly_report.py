@@ -24,8 +24,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_freshness import GUIDE_GLOBS, front_matter  # noqa: E402
 
-SITE = "https://sarangambekar1997.github.io/data-engineering-handbook/"
-REPO_URL = "https://github.com/sarangambekar1997/data-engineering-handbook/"
+SITE = "https://HichamErrihani-Eng.github.io/data-engineering-handbook/"
+REPO_URL = "https://github.com/HichamErrihani-Eng/data-engineering-handbook/"
 STALE_AFTER_DAYS = 180
 RECENT_DAYS = 30
 

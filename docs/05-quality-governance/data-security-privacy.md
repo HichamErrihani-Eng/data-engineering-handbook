@@ -291,7 +291,7 @@ Ship these to a central store, keep them longer than the data they describe, and
 - **Pin and scan dependencies.** Lock versions, run `pip-audit` or Dependabot, and review new packages. Malicious lookalike packages exist.
 - **Minimal images.** Build containers from small base images, run as a non-root user, and scan them.
 - **Protect CI.** A pipeline that can deploy to production is a target. Use short-lived credentials via OIDC instead of stored cloud keys, and protect the main branch.
-- **Separate environments.** Development never reads production PII. Use synthetic or masked data, like the generated dataset in the [labs](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs).
+- **Separate environments.** Development never reads production PII. Use synthetic or masked data, like the generated dataset in the [labs](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs).
 - **Validate untrusted input.** Files and API responses are untrusted. Use parameterised queries, never string-built SQL, and avoid `pickle` or `eval` on external data.
 
 ```python

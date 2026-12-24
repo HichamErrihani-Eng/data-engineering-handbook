@@ -44,7 +44,7 @@ representing the project elsewhere.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by opening a [confidential report](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new) or, if you'd rather not do so publicly, through GitHub's [report abuse](https://github.com/contact/report-abuse) form. All complaints will be reviewed and investigated promptly and fairly.
+reported by opening a [confidential report](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new) or, if you'd rather not do so publicly, through GitHub's [report abuse](https://github.com/contact/report-abuse) form. All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
 

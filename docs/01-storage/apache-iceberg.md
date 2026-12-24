@@ -9,7 +9,7 @@ lab_source: labs/09-iceberg-lakehouse/lake.py
 
 **Prerequisites:** [Cloud Storage](cloud-storage.md) · [PySpark](../02-processing/pyspark-reference.md)
 
-**Related:** [Lab 09](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse) · [Databricks](../02-processing/databricks-reference.md) · [Snowflake](snowflake-reference.md) · [Trino](../02-processing/trino-federation.md) · [Azure and Fabric](azure-fabric.md) · [DE Concepts](../00-foundations/de-concepts.md) · [Glossary](../99-reference/glossary.md)
+**Related:** [Lab 09](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse) · [Databricks](../02-processing/databricks-reference.md) · [Snowflake](snowflake-reference.md) · [Trino](../02-processing/trino-federation.md) · [Azure and Fabric](azure-fabric.md) · [DE Concepts](../00-foundations/de-concepts.md) · [Glossary](../99-reference/glossary.md)
 
 ---
 

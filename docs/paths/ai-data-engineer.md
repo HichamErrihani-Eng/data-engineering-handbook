@@ -20,7 +20,7 @@
 *Goal: give a model the right context from your own documents.*
 
 - **Read:** [Embeddings](../07-ai/embeddings.md), [Vector Databases](../07-ai/vector-databases.md) and [RAG](../07-ai/rag.md).
-- **Do:** [Lab 07, Capstone: Docs RAG](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/07-docs-rag) (60–90 minutes): chunking, a BM25 index and a retrieval evaluation (hit rate and MRR) over this handbook's own guides.
+- **Do:** [Lab 07, Capstone: Docs RAG](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/07-docs-rag) (60–90 minutes): chunking, a BM25 index and a retrieval evaluation (hit rate and MRR) over this handbook's own guides.
 
 **Checkpoint:** retrieval misses a document that contains the answer. List the causes, from chunking to ranking, and how you would tell them apart.
 
@@ -37,7 +37,7 @@
 *Goal: measure quality before and after release.*
 
 - **Read:** [Evals](../07-ai/eval-and-evals.md), then [AI Observability](../07-ai/ai-observability.md).
-- **Do:** [Lab 08, Data Quality Gates](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/08-data-quality) (60–90 minutes). The same idea, checks with thresholds that block a release, applies to the data that feeds a model. Read [Data Quality](../05-quality-governance/data-quality.md) alongside it.
+- **Do:** [Lab 08, Data Quality Gates](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/08-data-quality) (60–90 minutes). The same idea, checks with thresholds that block a release, applies to the data that feeds a model. Read [Data Quality](../05-quality-governance/data-quality.md) alongside it.
 
 **Checkpoint:** design an evaluation set for a support chatbot: how many questions, how they are labelled, and what result would stop a release.
 

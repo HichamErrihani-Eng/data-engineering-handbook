@@ -64,23 +64,23 @@ New guides follow the same template as the existing ones: Basic to Advanced, pit
 |------|--------|
 | Run Labs 04 and 05 (Kafka, Airflow) in CI, not only validate their Compose files | Done |
 | A dev container so every lab starts in one click | Done |
-| Data quality lab with Great Expectations or Soda | Done ([Lab 08](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/08-data-quality)) |
-| Apache Iceberg lab | Done ([Lab 09](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse)) |
-| Change data capture lab with Debezium | Done ([Lab 10](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/10-cdc-debezium)) |
+| Data quality lab with Great Expectations or Soda | Done ([Lab 08](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/08-data-quality)) |
+| Apache Iceberg lab | Done ([Lab 09](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/09-iceberg-lakehouse)) |
+| Change data capture lab with Debezium | Done ([Lab 10](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/10-cdc-debezium)) |
 
 ## Site
 
 | Item | Status |
 |------|--------|
 | PDF export: one PDF per guide and one for the whole handbook | Done ([how it works](maintenance.md#pdfs-and-printing)) |
-| EPUB export | Not planned: the guides are code and diagram heavy, which suits fixed-layout PDF better. Open a [topic request](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=topic-request.yml) if you need it. |
+| EPUB export | Not planned: the guides are code and diagram heavy, which suits fixed-layout PDF better. Open a [topic request](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=topic-request.yml) if you need it. |
 | Print-friendly guides and cheat sheets | Done |
 | Role-based learning paths (analytics engineer, platform engineer, AI engineer) | Done ([paths](paths/index.md)) |
 
 ## How to influence the roadmap
 
-- **Ask for a topic** with the [topic request](https://github.com/sarangambekar1997/data-engineering-handbook/issues/new?template=topic-request.yml) form. Add a 👍 to an existing request to show demand; requests with more support move up.
-- **Pick up an item.** Filter the issues by [help wanted](https://github.com/sarangambekar1997/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22help+wanted%22) or [good first issue](https://github.com/sarangambekar1997/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22), and comment to claim one so work is not duplicated.
-- **Discuss** direction in [Discussions](https://github.com/sarangambekar1997/data-engineering-handbook/discussions).
+- **Ask for a topic** with the [topic request](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues/new?template=topic-request.yml) form. Add a 👍 to an existing request to show demand; requests with more support move up.
+- **Pick up an item.** Filter the issues by [help wanted](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22help+wanted%22) or [good first issue](https://github.com/HichamErrihani-Eng/data-engineering-handbook/issues?q=is%3Aopen+label%3A%22good+first+issue%22), and comment to claim one so work is not duplicated.
+- **Discuss** direction in [Discussions](https://github.com/HichamErrihani-Eng/data-engineering-handbook/discussions).
 
-Completed work is recorded in the [changelog](https://github.com/sarangambekar1997/data-engineering-handbook/blob/main/CHANGELOG.md).
+Completed work is recorded in the [changelog](https://github.com/HichamErrihani-Eng/data-engineering-handbook/blob/main/CHANGELOG.md).

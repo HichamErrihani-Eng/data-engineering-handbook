@@ -44,7 +44,7 @@ PAGE = """<!doctype html><meta charset="utf-8"><style>
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--kicker", default="Sarang's")
+    parser.add_argument("--kicker", default="Hicham's")
     parser.add_argument("--title", default="Data Engineering Handbook")
     parser.add_argument("--tagline", default="From first query to production pipelines, and the LLMs on top.")
     parser.add_argument("--footer", default="Guides · hands-on labs · interview prep · open source")

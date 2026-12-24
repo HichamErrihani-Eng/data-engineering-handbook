@@ -7,7 +7,7 @@ reporting responsibly if you find them.
 
 ## What to report privately
 
-Use GitHub's [private vulnerability reporting](https://github.com/sarangambekar1997/data-engineering-handbook/security/advisories/new) (Security → Advisories → Report a vulnerability) rather than a public issue for:
+Use GitHub's [private vulnerability reporting](https://github.com/HichamErrihani-Eng/data-engineering-handbook/security/advisories/new) (Security → Advisories → Report a vulnerability) rather than a public issue for:
 
 - A dependency in `requirements-docs.txt` or any `labs/*/requirements.txt` with
   a known, exploitable CVE.

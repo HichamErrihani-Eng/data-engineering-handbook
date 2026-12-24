@@ -11,7 +11,7 @@ lab_source: labs/05-airflow-orchestration/Dockerfile
 
 **Related:** [dbt](../02-processing/dbt-reference.md) · [PySpark](../02-processing/pyspark-reference.md) · [Data Quality](../05-quality-governance/data-quality.md) · [Kubernetes](../06-infrastructure/kubernetes-for-de.md) · [Testing and CI/CD](../06-infrastructure/testing-cicd.md) · [Glossary](../99-reference/glossary.md)
 
-**Practice:** [Lab 05 — Airflow Orchestration](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/05-airflow-orchestration)
+**Practice:** [Lab 05 — Airflow Orchestration](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/05-airflow-orchestration)
 
 ---
 

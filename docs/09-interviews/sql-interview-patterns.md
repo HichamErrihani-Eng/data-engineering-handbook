@@ -7,7 +7,7 @@ verified: 2026-09-29
 
 **Prerequisites:** [SQL Reference](../00-foundations/sql-reference.md)
 
-**Related:** [Interview Roadmap](interview-roadmap.md) · [DuckDB & Polars](../02-processing/duckdb-polars.md) · [Lab 01 — SQL Analytics](https://github.com/sarangambekar1997/data-engineering-handbook/tree/main/labs/01-sql-analytics) · [Glossary](../99-reference/glossary.md)
+**Related:** [Interview Roadmap](interview-roadmap.md) · [DuckDB & Polars](../02-processing/duckdb-polars.md) · [Lab 01 — SQL Analytics](https://github.com/HichamErrihani-Eng/data-engineering-handbook/tree/main/labs/01-sql-analytics) · [Glossary](../99-reference/glossary.md)
 
 ---
 
