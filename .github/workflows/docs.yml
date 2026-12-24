@@ -87,6 +87,11 @@ jobs:
           playwright install --with-deps chromium
           python tools/build_pdfs.py ${{ github.event_name == 'pull_request' && '--sample 3' || '' }}
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
