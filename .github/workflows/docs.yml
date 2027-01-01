@@ -92,7 +92,7 @@ jobs:
           python tools/build_pdfs.py ${{ github.event_name == 'pull_request' && '--sample 3' || '' }}
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
         with:
           enablement: true
 
